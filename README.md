@@ -4,9 +4,9 @@ Gap-free historical dataset of the **Reserve Bank of India (RBI) Reference
 Exchange Rates** for major currencies against the Indian Rupee (INR),
 auto-updated daily at 06:00 IST by a scheduled GitHub Actions workflow.
 
-**Coverage:** August 25, 1998 to December 18, 2026 (28.3 years)
-**Total Records:** 27,295
-**Total Trading Days:** 6,729
+**Coverage:** August 25, 1998 to December 21, 2026 (28.3 years)
+**Total Records:** 27,301
+**Total Trading Days:** 6,730
 
 ## Data
 
